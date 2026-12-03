@@ -11,7 +11,7 @@ extension:
 
 repo:
   github: Alex-Monahan/pivot_table
-  ref: b6b168a4b0f58ecf63c77af8debdbb534980ae5b
+  ref: 8a2f61136ffc0c26ed4f717a34201ed01897f1fb
 
 docs:
   hello_world: |
